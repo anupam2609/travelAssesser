@@ -1,0 +1,1 @@
+__clsProperty___ = "Core - Logger:initializer"
